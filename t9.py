@@ -1,0 +1,5 @@
+sentence=input("enter a sentence:")
+words=sentence.split()
+unqword=set(words)
+print("uniquie words")
+print(unqword)
